@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Photographer | Brynn VB Photography</title>
+    <link rel="stylesheet"
+        href="https://th.bing.com/th/id/OIP.fbs09js7oN8O4R_oKNn3GAHaHa?w=169&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="https://static.wixstatic.com/media/fcf92a_ed0b169482af42f9b4b682ab0c332da9~mv2.png/v1/crop/x_135,y_225,w_1060,h_690/fill/w_518,h_342,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/photography%20(1).png"
+                alt="Brynn VB Photography" width="259" height="171" style="object-fit:cover;">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="meet-me.html">about</a></li>
+                <li><a href="pricing.html">pricing</a></li>
+                <li><a href="portfolio.html">portfolio</a></li>
+                <li><a href="contact.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-slider">
+            <div class="slide active" style="background-image: url('images/hero-1.png');">
+                <div class="slide-content">emotional</div>
+            </div>
+            <div class="slide" style="background-image: url('images/hero-2.png');">
+                <div class="slide-content">unscripted</div>
+            </div>
+            <div class="slide" style="background-image: url('images/hero-3.png');">
+                <div class="slide-content">authentic</div>
+            </div>
+            <div class="slide" style="background-image: url('images/hero-1.png');">
+                <div class="slide-content">timeless</div>
+            </div>
+
+            <div class="slider-dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#">📷</a>
+            <a href="#">f</a>
+        </div>
+        <p><a href="mailto:brynn@brynnvbphotography.com">brynn@brynnvbphotography.com</a></p>
+        <p>&copy;2024 by Brynn VB Photography.</p>
+        <p>Memphis Documentary Style Photographer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
