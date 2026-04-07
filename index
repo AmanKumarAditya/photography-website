@@ -65,3 +65,718 @@
 </body>
 
 </html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Brynn VB Photography</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="https://static.wixstatic.com/media/fcf92a_ed0b169482af42f9b4b682ab0c332da9~mv2.png/v1/crop/x_135,y_225,w_1060,h_690/fill/w_518,h_342,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/photography%20(1).png" alt="Brynn VB Photography" width="259" height="171" style="object-fit:cover;">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="meet-me.html">about</a></li>
+                <li><a href="pricing.html">pricing</a></li>
+                <li><a href="portfolio.html">portfolio</a></li>
+                <li><a href="contact.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="contact-section">
+            <h2>Ready to do this thing?!</h2>
+            
+            <div class="contact-toggles">
+                <button class="toggle-btn" data-target="form-weddings">weddings!</button>
+                <button class="toggle-btn active" data-target="form-other">something else!</button>
+            </div>
+
+            <form id="form-weddings" class="contact-form">
+                <input type="text" placeholder="First & Last Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Fiancé's Name">
+                <input type="date" placeholder="Wedding Date">
+                <input type="text" placeholder="Venue/Location">
+                <textarea rows="5" placeholder="Tell me about yourselves and your wedding vision!"></textarea>
+                <button type="submit">Send</button>
+            </form>
+
+            <form id="form-other" class="contact-form active">
+                <input type="text" placeholder="First & Last Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="What type of session are you looking for? (family, seniors, etc.)">
+                <textarea rows="5" placeholder="Tell me more!"></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#">📷</a>
+            <a href="#">f</a>
+        </div>
+        <p><a href="mailto:brynn@brynnvbphotography.com">brynn@brynnvbphotography.com</a></p>
+        <p>&copy;2024 by Brynn VB Photography.</p>
+        <p>Memphis Documentary Style Photographer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About me | Brynn VB Photography</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="https://static.wixstatic.com/media/fcf92a_ed0b169482af42f9b4b682ab0c332da9~mv2.png/v1/crop/x_135,y_225,w_1060,h_690/fill/w_518,h_342,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/photography%20(1).png"
+                alt="Brynn VB Photography" width="259" height="171" style="object-fit:cover;">
+            e </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="meet-me.html">about</a></li>
+                <li><a href="pricing.html">pricing</a></li>
+                <li><a href="portfolio.html">portfolio</a></li>
+                <li><a href="contact.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="about-section">
+            <div class="about-text">
+                <h2>I'm so happy you're here.</h2>
+                <p>Hi! My name is Brynn VanBlaricom. VB for short because no one wants to try to spell VanBlaricom
+                    (including me). Born and raised in the 901 and proud of it. I'm a wife of 8 years to my high school
+                    sweetheart & a mom to a 4 year old boy who stole my heart and a baby girl who joined us in the
+                    spring of 2024. The three of them are the inspiration and motivation for everything I do. I'm a 7 on
+                    the enneagram which basically means I have serious FOMO. I'm always down for an adventure and I'm
+                    already so excited to meet you! my goal every day is to have at least one moment of pure joy and
+                    laugh until tears fall.</p>
+                <p>things I love in no particular order: sunrises & sunsets. burning candles. binge watching tv shows
+                    with my husband. walking on grass with bare feet. exchanging a smile with a stranger in passing.
+                    chick-fil-a sauce. driving with the windows down (unless i just washed my hair). fresh fluffy
+                    towels. harry potter. the smell of a newborn baby. rainy days if i don't have to leave the house. my
+                    job. you.</p>
+                <p>Why me?<br>
+                    choosing a photographer is not easy. I get it. and I'm so honored you're considering hiring me. I
+                    think what makes me different is that I care so much more about capturing genuine emotion and true
+                    human connection than i do about a perfect photograph. I sincerely believe that our authentic selves
+                    are better than any glamorized version. and i carry this belief into my work. I also believe that
+                    seeing beautiful photographs of your life is very therapeutic and can change the way you see it.
+                    I'll be your third wheel. I'll burp your baby. I'll carry the train of your dress. I'll hug your
+                    mom. I'll laugh and cry with you. when you hire me. we're in it together.</p>
+            </div>
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80"
+                    alt="Brynn Portrait" class="about-img">
+                <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80"
+                    alt="Brynn Family" class="about-img">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#">📷</a>
+            <a href="#">f</a>
+        </div>
+        <p><a href="mailto:brynn@brynnvbphotography.com">brynn@brynnvbphotography.com</a></p>
+        <p>&copy;2024 by Brynn VB Photography.</p>
+        <p>Memphis Documentary Style Photographer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About me | Brynn VB Photography</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="https://static.wixstatic.com/media/fcf92a_ed0b169482af42f9b4b682ab0c332da9~mv2.png/v1/crop/x_135,y_225,w_1060,h_690/fill/w_518,h_342,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/photography%20(1).png"
+                alt="Brynn VB Photography" width="259" height="171" style="object-fit:cover;">
+            e </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="meet-me.html">about</a></li>
+                <li><a href="pricing.html">pricing</a></li>
+                <li><a href="portfolio.html">portfolio</a></li>
+                <li><a href="contact.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="about-section">
+            <div class="about-text">
+                <h2>I'm so happy you're here.</h2>
+                <p>Hi! My name is Brynn VanBlaricom. VB for short because no one wants to try to spell VanBlaricom
+                    (including me). Born and raised in the 901 and proud of it. I'm a wife of 8 years to my high school
+                    sweetheart & a mom to a 4 year old boy who stole my heart and a baby girl who joined us in the
+                    spring of 2024. The three of them are the inspiration and motivation for everything I do. I'm a 7 on
+                    the enneagram which basically means I have serious FOMO. I'm always down for an adventure and I'm
+                    already so excited to meet you! my goal every day is to have at least one moment of pure joy and
+                    laugh until tears fall.</p>
+                <p>things I love in no particular order: sunrises & sunsets. burning candles. binge watching tv shows
+                    with my husband. walking on grass with bare feet. exchanging a smile with a stranger in passing.
+                    chick-fil-a sauce. driving with the windows down (unless i just washed my hair). fresh fluffy
+                    towels. harry potter. the smell of a newborn baby. rainy days if i don't have to leave the house. my
+                    job. you.</p>
+                <p>Why me?<br>
+                    choosing a photographer is not easy. I get it. and I'm so honored you're considering hiring me. I
+                    think what makes me different is that I care so much more about capturing genuine emotion and true
+                    human connection than i do about a perfect photograph. I sincerely believe that our authentic selves
+                    are better than any glamorized version. and i carry this belief into my work. I also believe that
+                    seeing beautiful photographs of your life is very therapeutic and can change the way you see it.
+                    I'll be your third wheel. I'll burp your baby. I'll carry the train of your dress. I'll hug your
+                    mom. I'll laugh and cry with you. when you hire me. we're in it together.</p>
+            </div>
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80"
+                    alt="Brynn Portrait" class="about-img">
+                <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80"
+                    alt="Brynn Family" class="about-img">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#">📷</a>
+            <a href="#">f</a>
+        </div>
+        <p><a href="mailto:brynn@brynnvbphotography.com">brynn@brynnvbphotography.com</a></p>
+        <p>&copy;2024 by Brynn VB Photography.</p>
+        <p>Memphis Documentary Style Photographer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | Brynn VB Photography</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="https://static.wixstatic.com/media/fcf92a_ed0b169482af42f9b4b682ab0c332da9~mv2.png/v1/crop/x_135,y_225,w_1060,h_690/fill/w_518,h_342,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/photography%20(1).png" alt="Brynn VB Photography" width="259" height="171" style="object-fit:cover;">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="meet-me.html">about</a></li>
+                <li><a href="pricing.html">pricing</a></li>
+                <li><a href="portfolio.html">portfolio</a></li>
+                <li><a href="contact.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pricing-hero">
+            <div class="pricing-box">
+                <p>elopement collections from $1200</p>
+                <p>wedding collections from $3400</p>
+                <p>newborn sessions $500</p>
+                <p>mini family sessions $300</p>
+                <div class="pricing-links">
+                    <a href="contact.html" class="btn">contact</a>
+                    <a href="index.html" class="btn">home</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#">📷</a>
+            <a href="#">f</a>
+        </div>
+        <p><a href="mailto:brynn@brynnvbphotography.com">brynn@brynnvbphotography.com</a></p>
+        <p>&copy;2024 by Brynn VB Photography.</p>
+        <p>Memphis Documentary Style Photographer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Slider Logic for Home Page
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    
+    if (slides.length > 0) {
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            slides[index].classList.add('active');
+            dots[index].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        let slideInterval = setInterval(nextSlide, 5000);
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                clearInterval(slideInterval);
+                currentSlide = index;
+                showSlide(currentSlide);
+                slideInterval = setInterval(nextSlide, 5000);
+            });
+        });
+    }
+
+    // Contact Form Toggle Logic
+    const toggleBtns = document.querySelectorAll('.toggle-btn');
+    const forms = document.querySelectorAll('.contact-form');
+
+    if (toggleBtns.length > 0) {
+        toggleBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active from all
+                toggleBtns.forEach(b => b.classList.remove('active'));
+                forms.forEach(f => f.classList.remove('active'));
+
+                // Add active to clicked
+                btn.classList.add('active');
+                const targetForm = document.getElementById(btn.dataset.target);
+                if(targetForm) targetForm.classList.add('active');
+            });
+        });
+    }
+});
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:wght@300;400;500&display=swap');
+
+:root {
+    --bg-color: #FDFDFD;
+    --text-color: #333333;
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'Work Sans', sans-serif;
+    --nav-color: #777;
+    --footer-text: #999;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--body-font);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: var(--nav-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--text-color);
+}
+
+/* Header & Navigation */
+header {
+    text-align: center;
+    padding: 3rem 0 2rem;
+}
+
+.logo {
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+.logo img {
+    height: 170px;
+    /* Adjust based on logo SVG */
+    margin-bottom: 0.5rem;
+}
+
+.logo h1 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: #444;
+}
+
+.logo h1 span {
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    /* Or a script font if added later */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+nav a {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: lowercase;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 4rem 0 2rem;
+    font-size: 0.75rem;
+    color: var(--footer-text);
+}
+
+.social-icons {
+    margin-bottom: 1rem;
+}
+
+.social-icons a {
+    color: var(--text-color);
+    font-size: 1.2rem;
+    margin: 0 0.5rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+/* Page Layouts */
+main {
+    min-height: 60vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Home Page */
+.hero-slider {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide.active {
+    opacity: 0.8;
+    /* Slight fade to read text */
+}
+
+.slide::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    /* Dark overlay */
+}
+
+.slide-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #fff;
+    font-family: var(--heading-font);
+    font-size: 3rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 1rem;
+    z-index: 10;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dot.active {
+    background-color: #fff;
+}
+
+/* Meet Me (About) */
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    padding: 4rem 0;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-text h2 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: #444;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+.about-images {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+.about-img {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 50%;
+    /* Oval/circle look */
+}
+
+/* Pricing Page */
+.pricing-hero {
+    position: relative;
+    height: 100vh;
+    background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80');
+    /* Rings/flowers placeholder */
+    background-size: cover;
+    background-position: center;
+    margin-top: -160px;
+    /* Pull up behind header */
+    padding-top: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pricing-box {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 3rem;
+    border-radius: 4px;
+    font-family: var(--body-font);
+}
+
+.pricing-box p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.pricing-links {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.btn {
+    background: #fff;
+    padding: 0.5rem 2rem;
+    border: 1px solid #ddd;
+    color: #444;
+    font-size: 0.8rem;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    background: #444;
+    color: #fff;
+}
+
+/* Portfolio Grid */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding: 4rem 0;
+}
+
+.portfolio-card {
+    text-align: center;
+}
+
+.portfolio-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+/* Contact */
+.contact-section {
+    text-align: center;
+    padding: 4rem 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-section h2 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+}
+
+.contact-toggles {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.toggle-btn {
+    background: transparent;
+    border: 1px solid #ccc;
+    padding: 1rem 3rem;
+    font-family: var(--heading-font);
+    font-size: 1.2rem;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.toggle-btn.active,
+.toggle-btn:hover {
+    background: #333;
+    color: #fff;
+    border-color: #333;
+}
+
+.contact-form {
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+}
+
+.contact-form.active {
+    display: flex;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    font-family: var(--body-font);
+    background: transparent;
+}
+
+.contact-form button {
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 1rem;
+    font-family: var(--body-font);
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-section {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .pricing-hero {
+        margin-top: 0;
+        padding-top: 0;
+    }
+}
+
